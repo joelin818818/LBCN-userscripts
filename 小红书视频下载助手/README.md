@@ -1,12 +1,12 @@
 # 小红书视频下载助手（油猴脚本）
 
-> [返回脚本合集总目录](../README.md) · 安装：[GreasyFork 596284](https://greasyfork.org/zh-CN/scripts/596284)
+> [返回脚本合集总目录](../README.md) · 发布页：[GreasyFork 596284](https://greasyfork.org/zh-CN/scripts/596284)
 
 小红书视频一键下载：在首页推荐弹窗里直接保存视频，**不用再点开帖子链接**；自动识别正在播放的那一条，支持 **4K / 2K / 1080P / 720P** 多画质选择。左下角一个悬浮球，鼠标移上去就展开成下载窗口。
 
-> 致敬并参考原作者 **徐鹏飞** 的脚本逻辑：https://greasyfork.org/zh-CN/scripts/561227
+> 致敬并参考原作者 **徐鹏飞** 的脚本逻辑：https://greasyfork.org/zh-CN/scripts/561227 · 详见 [NOTICE.md](./NOTICE.md)
 
----
+**生效站点**：`https://www.xiaohongshu.com/*`；仅解析当前浏览器中已加载的公开视频流，不上传任何数据。
 
 ## 功能
 
@@ -18,12 +18,6 @@
   鼠标离开窗口 1 秒后才自动收回成圆形图标，移动慢一点也不会闪退
 - 下载保底：`GM_download` 失败时自动降级为浏览器原生下载，并复制直链到剪贴板
 - 标题自动作为文件名，自动过滤非法字符
-
-## 安装
-
-1. 安装脚本管理器：Tampermonkey / Violentmonkey / ScriptCat。
-2. 打开本仓库的 [`dist/xhs-video-downloader.user.js`](./dist/xhs-video-downloader.user.js)，或前往 [GreasyFork 596284](https://greasyfork.org/zh-CN/scripts/596284) 安装以获取自动更新。
-3. 访问 `https://www.xiaohongshu.com/`，左下角出现红色悬浮球即可使用。
 
 ## 工作原理
 
@@ -82,21 +76,7 @@
 - **改进**：URL 补协议与 `\u002F` 还原、按 URL 去重、编码不再写死（遍历 stream 全部编码）
 - **改进**：按钮状态机（未检测 / 可下载 / 下载中带百分比）、显示当前笔记标题、低置信度提醒
 - **改进**：新增「复制直链」「重新检测」，下载失败自动降级并复制直链
-- **工程**：源码拆分为 8 个模块，`build.js` 一键构建，版本号集中在 `package.json`
 
 ### v1.0.2
 
 - 初始版本：4K / 2K / 1080P 多画质选择，左下角悬浮按钮
-
-## 说明
-
-本仓库仅发布构建后的成品 `.user.js`，`src/`、`build.js`、`test/`、`package.json` 等开发工程文件不随仓库分发。
-
-## 免责声明
-
-本脚本仅供个人学习研究使用，请勿用于批量抓取或商业用途。
-视频版权归原作者与平台所有，下载内容请勿二次传播。详见 [NOTICE.md](./NOTICE.md)。
-
-## License
-
-[MIT](./LICENSE) © LBCN
