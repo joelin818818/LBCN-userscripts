@@ -7,7 +7,7 @@
 // @description  12306 余票全信息增强：车次局属（路局，如成都局）、车型与车号（含和谐号/复兴号类别）、席位图鉴（右侧停靠浮窗、多图完整展示）、票价折扣；左侧信息面板 + Excel 式行高亮，数据接口复用 12306 官方。
 // @author       LBCN
 // @license      MIT
-// @homepageURL  https://github.com/joelin818818/LBCN-userscripts
+// @homepageURL  https://github.com/joelin818818/LBCN-userscripts/tree/main/12306%E4%BD%99%E7%A5%A8%E5%8F%8A%E6%9F%A5%E8%AF%A2
 // @supportURL   https://github.com/joelin818818/LBCN-userscripts/issues
 // @updateURL    https://scriptcat.org/scripts/code/8031/12306%E4%BD%99%E7%A5%A8%E5%85%A8%E4%BF%A1%E6%81%AF%E5%A2%9E%E5%BC%BA%EF%BC%9A%E5%B1%80%E5%B1%9E%C2%B7%E8%BD%A6%E5%9E%8B%E8%BD%A6%E5%8F%B7%C2%B7%E5%B8%AD%E4%BD%8D%E5%9B%BE%E9%89%B4%C2%B7%E7%A5%A8%E4%BB%B7%E6%8A%98%E6%89%A3.user.js
 // @downloadURL  https://scriptcat.org/scripts/code/8031/12306%E4%BD%99%E7%A5%A8%E5%85%A8%E4%BF%A1%E6%81%AF%E5%A2%9E%E5%BC%BA%EF%BC%9A%E5%B1%80%E5%B1%9E%C2%B7%E8%BD%A6%E5%9E%8B%E8%BD%A6%E5%8F%B7%C2%B7%E5%B8%AD%E4%BD%8D%E5%9B%BE%E9%89%B4%C2%B7%E7%A5%A8%E4%BB%B7%E6%8A%98%E6%89%A3.user.js

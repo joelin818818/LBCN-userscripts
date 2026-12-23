@@ -35,7 +35,8 @@
 // @match        *://link.toutiao.com/?*
 // @grant        none
 // @run-at       document-start
-// @homepageURL  https://greasyfork.org/zh-TW/scripts/573126
+// @homepageURL  https://github.com/joelin818818/LBCN-userscripts/tree/main/Auto%20Redirect%20Purifier%20(%E8%87%AA%E5%8A%A8%E9%87%8D%E5%AE%9A%E5%90%91%E5%87%80%E5%8C%96)
+// @supportURL   https://github.com/joelin818818/LBCN-userscripts/issues
 // @updateURL    https://scriptcat.org/scripts/code/8937/Auto%20Redirect%20Purifier%20(%E8%87%AA%E5%8A%A8%E9%87%8D%E5%AE%9A%E5%90%91%E5%87%80%E5%8C%96).user.js
 // @downloadURL  https://scriptcat.org/scripts/code/8937/Auto%20Redirect%20Purifier%20(%E8%87%AA%E5%8A%A8%E9%87%8D%E5%AE%9A%E5%90%91%E5%87%80%E5%8C%96).user.js
 // ==/UserScript==

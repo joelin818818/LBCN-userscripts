@@ -12,6 +12,8 @@
 // @grant        GM_registerMenuCommand
 // @grant        unsafeWindow
 // @run-at       document-start
+// @homepageURL  https://github.com/joelin818818/LBCN-userscripts/tree/main/Seeyon%20OA%20Optimizer%20(%E8%87%AA%E7%94%A8%E7%89%88)
+// @supportURL   https://github.com/joelin818818/LBCN-userscripts/issues
 // @updateURL    https://scriptcat.org/scripts/code/8936/Seeyon%20OA%20Optimizer%20(%E8%87%AA%E7%94%A8%E7%89%88).user.js
 // @downloadURL  https://scriptcat.org/scripts/code/8936/Seeyon%20OA%20Optimizer%20(%E8%87%AA%E7%94%A8%E7%89%88).user.js
 // ==/UserScript==

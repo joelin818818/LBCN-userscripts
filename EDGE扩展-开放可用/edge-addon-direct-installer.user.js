@@ -8,6 +8,8 @@
 // @match        https://microsoftedge.microsoft.com/addons/detail/*
 // @grant        none
 // @run-at       document-idle
+// @homepageURL  https://github.com/joelin818818/LBCN-userscripts/tree/main/EDGE%E6%89%A9%E5%B1%95-%E5%BC%80%E6%94%BE%E5%8F%AF%E7%94%A8
+// @supportURL   https://github.com/joelin818818/LBCN-userscripts/issues
 // ==/UserScript==
 
 (function () {
