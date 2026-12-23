@@ -11,6 +11,8 @@
 // @grant        unsafeWindow
 // @connect      *
 // @run-at       document-start
+// @updateURL    https://scriptcat.org/scripts/code/8105/%E5%B0%8F%E7%BA%A2%E4%B9%A6%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B%EF%BC%9A4K%E8%B6%85%E6%B8%85%C2%B7%E5%A4%9A%E7%94%BB%E8%B4%A8%E5%88%87%E6%8D%A2%C2%B7%E7%B2%BE%E5%87%86%E5%AE%9A%E4%BD%8D%E6%97%A0%E6%B0%B4%E5%8D%B0%E7%89%88.user.js
+// @downloadURL  https://scriptcat.org/scripts/code/8105/%E5%B0%8F%E7%BA%A2%E4%B9%A6%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B%EF%BC%9A4K%E8%B6%85%E6%B8%85%C2%B7%E5%A4%9A%E7%94%BB%E8%B4%A8%E5%88%87%E6%8D%A2%C2%B7%E7%B2%BE%E5%87%86%E5%AE%9A%E4%BD%8D%E6%97%A0%E6%B0%B4%E5%8D%B0%E7%89%88.user.js
 // ==/UserScript==
 (function () {
     'use strict';

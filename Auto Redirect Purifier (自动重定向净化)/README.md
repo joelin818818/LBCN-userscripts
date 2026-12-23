@@ -1,6 +1,6 @@
 # Auto Redirect Purifier（自动重定向净化）
 
-> [返回脚本合集总目录](../README.md) · 发布页：[GreasyFork 573126](https://greasyfork.org/zh-TW/scripts/573126)
+> [返回脚本合集总目录](../README.md)
 
 自动无缝跳过外部链接的重定向提示页与二次确认步骤，净化拦截页面、还原最纯净的原始链接，告别「即将离开本站」等繁琐确认，也兼容 `meta refresh` 跳转。`@grant none`，占用极低。
 

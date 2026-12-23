@@ -16,11 +16,11 @@
 
 ### 1. [12306余票全信息增强](<./12306余票及查询/>)
 
-在 12306 余票查询页以左侧独立信息面板和悬停浮窗展示车次局属、车型车号、席位图鉴与票价折扣，数据复用 12306 官方接口，不上传任何个人数据。发布页：[GreasyFork 596275](https://greasyfork.org/zh-CN/scripts/596275) · 第三方署名：[NOTICE.md](<./12306余票及查询/NOTICE.md>)。
+在 12306 余票查询页以左侧独立信息面板和悬停浮窗展示车次局属、车型车号、席位图鉴与票价折扣，数据复用 12306 官方接口，不上传任何个人数据。
 
 ### 2. [小红书视频下载助手](<./小红书视频下载助手/>)
 
-在小红书首页推荐弹窗、瀑布流或帖子页自动识别正在播放的笔记，左下角悬浮球展开即可选择 4K / 2K / 1080P / 720P 画质并保存视频。发布页：[GreasyFork 596284](https://greasyfork.org/zh-CN/scripts/596284) · 致谢与声明：[NOTICE.md](<./小红书视频下载助手/NOTICE.md>)。
+在小红书首页推荐弹窗、瀑布流或帖子页自动识别正在播放的笔记，左下角悬浮球展开即可选择 4K / 2K / 1080P / 720P 画质并保存视频。
 
 ### 3. [Seeyon OA Optimizer（自用版）](<./Seeyon OA Optimizer (自用版)/>)
 
@@ -28,7 +28,7 @@
 
 ### 4. [Auto Redirect Purifier（自动重定向净化）](<./Auto Redirect Purifier (自动重定向净化)/>)
 
-自动无缝跳过 Google、YouTube、Steam、知乎、CSDN、微博等 20 余个平台的外部链接重定向提示页与二次确认步骤，也兼容 `meta refresh` 跳转，`@grant none`。发布页：[GreasyFork 573126](https://greasyfork.org/zh-TW/scripts/573126)。
+自动无缝跳过 Google、YouTube、Steam、知乎、CSDN、微博等 20 余个平台的外部链接重定向提示页与二次确认步骤，也兼容 `meta refresh` 跳转，`@grant none`。
 
 ### 5. [Edge 扩展直装助手](<./EDGE扩展-开放可用/>)
 
@@ -40,7 +40,7 @@
 
 1. 安装脚本管理器：[Tampermonkey](https://www.tampermonkey.net/) / Violentmonkey / ScriptCat。
 2. 选择安装方式：
-   - **推荐（自动更新）**：从上方「各项目简介」中的 GreasyFork 发布页安装，脚本随 GreasyFork 检查周期自动更新。
+   - **推荐（自动更新）**：从脚本发布页（ScriptCat 等）安装，脚本头部已配置 `@updateURL` / `@downloadURL`，可随脚本管理器检查周期自动更新。
    - **直接安装**：点击「项目一览」中的 `.user.js` 链接，按脚本管理器提示导入安装。
 3. 打开对应目标网站即可生效。各脚本的生效站点、开关入口与专属用法见各自 `README.md`。
 

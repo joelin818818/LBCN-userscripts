@@ -9,8 +9,8 @@
 // @license      MIT
 // @homepageURL  https://github.com/joelin818818/LBCN-userscripts
 // @supportURL   https://github.com/joelin818818/LBCN-userscripts/issues
-// @updateURL    https://update.greasyfork.org/scripts/596275/12306余票全信息增强.user.js
-// @downloadURL  https://update.greasyfork.org/scripts/596275/12306余票全信息增强.user.js
+// @updateURL    https://scriptcat.org/scripts/code/8031/12306%E4%BD%99%E7%A5%A8%E5%85%A8%E4%BF%A1%E6%81%AF%E5%A2%9E%E5%BC%BA%EF%BC%9A%E5%B1%80%E5%B1%9E%C2%B7%E8%BD%A6%E5%9E%8B%E8%BD%A6%E5%8F%B7%C2%B7%E5%B8%AD%E4%BD%8D%E5%9B%BE%E9%89%B4%C2%B7%E7%A5%A8%E4%BB%B7%E6%8A%98%E6%89%A3.user.js
+// @downloadURL  https://scriptcat.org/scripts/code/8031/12306%E4%BD%99%E7%A5%A8%E5%85%A8%E4%BF%A1%E6%81%AF%E5%A2%9E%E5%BC%BA%EF%BC%9A%E5%B1%80%E5%B1%9E%C2%B7%E8%BD%A6%E5%9E%8B%E8%BD%A6%E5%8F%B7%C2%B7%E5%B8%AD%E4%BD%8D%E5%9B%BE%E9%89%B4%C2%B7%E7%A5%A8%E4%BB%B7%E6%8A%98%E6%89%A3.user.js
 // @icon         https://www.12306.cn/index/images/logo.png
 // @match        https://kyfw.12306.cn/otn/leftTicket/init*
 // @match        https://kyfw.12306.cn/otn/leftTicketPrice/init*
