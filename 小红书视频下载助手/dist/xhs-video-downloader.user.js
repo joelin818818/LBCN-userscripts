@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         小红书视频下载助手：4K超清·多画质切换·精准定位无水印版
 // @namespace    https://scriptcat.org/zh-CN/script-show-page/8105
-// @version      1.2.2
+// @version      1.2.3
 // @description  小红书视频一键下载（仅供个人学习研究）：直接在首页弹窗保存视频，不用再点开帖子链接；自动识别正在播放的那条，支持 4K / 2K / 1080P / 720P 多画质，左下角悬浮按钮。
 // @author       LBCN
 // @license      MIT

@@ -6,11 +6,11 @@
 
 | 项目 | 简介 | 当前版本 | 安装脚本 | 详细说明 |
 | --- | --- | --- | --- | --- |
-| [12306余票全信息增强](<./12306余票及查询/>) | 12306 余票查询页增强：局属、车型车号、席位图鉴、票价折扣 | 1.2.7.3 | [12306余票全信息增强.user.js](<./12306余票及查询/dist/12306余票全信息增强.user.js>) | [README](<./12306余票及查询/README.md>) |
-| [小红书视频下载助手](<./小红书视频下载助手/>) | 首页弹窗内直接保存小红书视频，支持 4K/2K/1080P/720P 多画质 | 1.2.2 | [xhs-video-downloader.user.js](<./小红书视频下载助手/dist/xhs-video-downloader.user.js>) | [README](<./小红书视频下载助手/README.md>) |
-| [Seeyon OA Optimizer（自用版）](<./Seeyon OA Optimizer (自用版)/>) | 致远协同办公系统效能优化与多账号管理 | 1.8.7.0 | [seeyon-oa-optimizer.user.js](<./Seeyon OA Optimizer (自用版)/seeyon-oa-optimizer.user.js>) | [README](<./Seeyon OA Optimizer (自用版)/README.md>) |
-| [Auto Redirect Purifier（自动重定向净化）](<./Auto Redirect Purifier (自动重定向净化)/>) | 自动跳过外链重定向中间页与二次确认，还原原始链接 | 3.4 | [auto-redirect-purifier.user.js](<./Auto Redirect Purifier (自动重定向净化)/auto-redirect-purifier.user.js>) | [README](<./Auto Redirect Purifier (自动重定向净化)/README.md>) |
-| [Edge 扩展直装助手](<./EDGE扩展-开放可用/>) | 在 Edge 加载项详情页提供通用 CRX 下载入口，便于 Vivaldi 等浏览器安装 | 1.3.0 | [edge-addon-direct-installer.user.js](<./EDGE扩展-开放可用/edge-addon-direct-installer.user.js>) | [README](<./EDGE扩展-开放可用/README.md>) |
+| [12306余票全信息增强](<./12306余票及查询/>) | 12306 余票查询页增强：局属、车型车号、席位图鉴、票价折扣 | 1.2.7.4 | [12306余票全信息增强.user.js](<./12306余票及查询/dist/12306余票全信息增强.user.js>) | [README](<./12306余票及查询/README.md>) |
+| [小红书视频下载助手](<./小红书视频下载助手/>) | 首页弹窗内直接保存小红书视频，支持 4K/2K/1080P/720P 多画质 | 1.2.3 | [xhs-video-downloader.user.js](<./小红书视频下载助手/dist/xhs-video-downloader.user.js>) | [README](<./小红书视频下载助手/README.md>) |
+| [Seeyon OA Optimizer（自用版）](<./Seeyon OA Optimizer (自用版)/>) | 致远协同办公系统效能优化与多账号管理 | 1.8.7.1 | [seeyon-oa-optimizer.user.js](<./Seeyon OA Optimizer (自用版)/seeyon-oa-optimizer.user.js>) | [README](<./Seeyon OA Optimizer (自用版)/README.md>) |
+| [Auto Redirect Purifier（自动重定向净化）](<./Auto Redirect Purifier (自动重定向净化)/>) | 自动跳过外链重定向中间页与二次确认，还原原始链接 | 3.5 | [auto-redirect-purifier.user.js](<./Auto Redirect Purifier (自动重定向净化)/auto-redirect-purifier.user.js>) | [README](<./Auto Redirect Purifier (自动重定向净化)/README.md>) |
+| [Edge 扩展直装助手](<./EDGE扩展-开放可用/>) | 在 Edge 加载项详情页提供通用 CRX 下载入口，便于 Vivaldi 等浏览器安装 | 1.3.1 | [edge-addon-direct-installer.user.js](<./EDGE扩展-开放可用/edge-addon-direct-installer.user.js>) | [README](<./EDGE扩展-开放可用/README.md>) |
 
 ## 各项目简介
 

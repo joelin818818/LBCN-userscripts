@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Auto Redirect Purifier (自动重定向净化)
 // @namespace    https://scriptcat.org/zh-CN/script-show-page/8937
-// @version      3.4
+// @version      3.5
 // @description  自动无缝跳过外部链接重定向提示，净化拦截页面，还原最纯净的原始链接。告别"即将离开本站"等繁琐的二次确认步骤，0.1秒光速跳转！占用极低，丝滑体验。目前支持: Google、YouTube、Steam、Gitee、腾讯云开发者社区、知乎、掘金、CSDN、简书、微博、LeetCode、QQ邮箱、QQ客户端、开源中国、百度贴吧、豆瓣、Pixiv、语雀、金山文档、Facebook、Instagram、Telegram、Twitter 等全网超20个平台，并兼容 meta refresh 跳转。
 // @author       LBCN
 // @license      MIT

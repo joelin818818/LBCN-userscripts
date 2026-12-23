@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Edge Add-on Direct Installer (Edge 扩展直装助手)
 // @namespace    http://tampermonkey.net/
-// @version      1.3.0
+// @version      1.3.1
 // @description  Edge 加载项商店的扩展多为通用 Chromium 扩展。把详情页「与你的浏览器不兼容」替换为可用的 CRX 下载入口，下载后拖进 Vivaldi 扩展页即可弹出原生安装确认框。
 // @author       LBCN
 // @license      MIT
